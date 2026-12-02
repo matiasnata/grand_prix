@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# Generated PDF worker
+public/pdf.worker.min.mjs
+
+# Misc
+.DS_Store
+*.log
+.env*.local

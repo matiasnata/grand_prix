@@ -1,0 +1,5 @@
+- Stack recomendado: Next.js (App Router) con TypeScript y Tailwind CSS (o Vite + React + TypeScript), usando procesamiento en el cliente o API routes para leer los archivos sin necesidad de configurar una base de datos compleja en esta primera versión (podemos persistir en localStorage o JSON).
+- Código limpio y modular: separá claramente el parser de archivos (lógica de extracción de datos) de los componentes de interfaz visual.
+- Nombres descriptivos: usá nombres de variables, tipos y funciones claros y en español o inglés consistente, sin abreviaturas crípticas.
+- Diseño visual: estética deportiva moderna (estilo natación / acuático, tonos azul profundo, cian, blanco y gris pizarra), tipografía legible para tablas de tiempos (números tabulares), responsive para que los nadadores puedan verlo perfecto desde el celular en la pileta.
+- Verificación: antes de dar por terminada una tarea, verificá que el proyecto compile sin errores de TypeScript ni de build.

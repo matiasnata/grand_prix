@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --pool-deep: #061a33;
+    --pool-navy: #0b2c54;
+    --pool-cyan: #06b6d4;
+    --pool-ice: #ecfeff;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    background-color: #f4f8fc;
+    color: #0f172a;
+    font-family:
+      Inter,
+      -apple-system,
+      BlinkMacSystemFont,
+      "Segoe UI",
+      Roboto,
+      "Helvetica Neue",
+      Arial,
+      sans-serif;
+  }
+}
+
+.tabular-time {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+
+.pool-hero-bg {
+  background:
+    radial-gradient(circle at 88% 18%, rgba(34, 211, 238, 0.22), transparent 40%),
+    radial-gradient(circle at 12% 90%, rgba(14, 165, 233, 0.18), transparent 45%),
+    linear-gradient(135deg, #05152b 0%, #0a2647 52%, #0e3a66 100%);
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  .pool-hero-bg {
+    background: #0a2647 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
